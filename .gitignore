@@ -1,0 +1,44 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Test, lint and type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+
+# Local IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Training artifacts (remove these rules to publish model weights)
+*.pt
+*.pth
+*.ckpt
+runs/
+checkpoints/
+
+# Local logs and temporary files
+*.log
+*.tmp
